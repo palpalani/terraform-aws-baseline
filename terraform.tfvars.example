@@ -1,0 +1,8 @@
+aws_region        = "us-east-1"
+project           = "acme-platform"
+environment       = "dev"
+owner             = "platform-team@acme.example"
+cost_center       = "CC-1042"
+vpc_cidr          = "10.42.0.0/16"
+github_repository = "acme/platform-infra"
+github_oidc_branch = "main"
